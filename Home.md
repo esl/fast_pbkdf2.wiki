@@ -1,4 +1,4 @@
-Some comparisons between this fast_pbkdf2, the two more downloaded implementations of pbkdf2 for both erlang and elixir in hex, respectively, and custom pbkdf2 code as was last had in MongooseIM before using fast_pbkdf2.
+Some comparisons between this fast_pbkdf2, the two more downloaded implementations of pbkdf2 for both erlang and elixir in hex, respectively, and custom pbkdf2 code as was last had in MongooseIM before using fast_pbkdf2. All are run with sha256, and passwords and salt generated with `base64:encode(crypto:strong_rand_bytes(16))`.
 
 ## With input 10000 iterations #####
 
